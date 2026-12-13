@@ -1,3 +1,5 @@
+from abc import abstractmethod
+
 class Generator:
     def __init__(self, randomizer):
         self.randomizer = randomizer

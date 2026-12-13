@@ -1,6 +1,15 @@
+
+
 from utils import getInt, getYesNo
-from Randomizer.SystemRandomizer import SystemRandomizer
-from Generators.Dice.Die import Die
+
+import os
+import sys
+path=os.path.dirname(__file__)
+root=os.path.join(path, "..")
+sys.path.append(root)
+
+from Randomizers.SystemRandomizer import SystemRandomizer
+from Generators.Die import Die
 from Generators.Processors.Summary.Sum import Sum
 
 running=True
