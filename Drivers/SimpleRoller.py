@@ -28,3 +28,5 @@ while running:
 
     if not getYesNo("Roll again? (y/n)"):
         running=False
+
+print("Bye!")

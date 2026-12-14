@@ -1,6 +1,6 @@
-from Generators.Processors import Processor
+from Generators.Processors.Processor import Processor
 
-
+#A Processor that calculates the median of the output of its underlying generators.
 class Median(Processor):
     def __init__(self, randomizer, underlyingGenerators):
         super().__init__(randomizer, underlyingGenerators)

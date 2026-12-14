@@ -8,6 +8,7 @@ sys.path.append(root)
 
 from Randomizers.Randomizer import Randomizer
 
+#A Randomizer that uses the built-in random module to generate random numbers.
 class SystemRandomizer(Randomizer):
 
 
