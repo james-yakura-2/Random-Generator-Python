@@ -6,5 +6,4 @@ class Least(Processor):
          super().__init__(randomizer, underlyingGenerators)
 
      def Summarize(self, verboseInput):
-         values = self.Generate()
          return min(verboseInput)
